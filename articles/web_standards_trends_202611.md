@@ -27,7 +27,7 @@ https://blog.cybozu.io/entry/joining-w3c
 - [くらっち](https://x.com/kuracchi04)
   - 主にECMA262に関連するトピックを執筆
   - 今月の推しトピックは「Immutable ArrayBuffers for stage 3」
-- こばりょー
+- [こばりょー](https://x.com/re00871489)
   - 主にDesign tokenに関連するトピックを執筆
   - 今月の推しトピックは「Style Dictionary v5.8.0のリリース」
   - 自己紹介：kintoneのプロダクトデザイナーです。よろしくお願いします。
